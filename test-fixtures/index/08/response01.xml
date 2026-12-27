@@ -1,0 +1,13 @@
+<sru:searchRetrieveResponse xmlns:sru="http://docs.oasis-open.org/ns/search-ws/sruResponse">
+  <sru:numberOfRecords>2</sru:numberOfRecords>
+  <sru:records>
+    <sru:record>
+      <sru:recordSchema>info:srw/schema/1/foo</sru:recordSchema>
+      <sru:recordXMLEscaping>xml</sru:recordXMLEscaping>
+      <sru:recordData>
+        <dc:title xmlns:dc="http://purl.org/dc/elements/1.1/">Example</dc:title>
+      </sru:recordData>
+      <sru:recordPosition>1</sru:recordPosition>
+    </sru:record>
+  </sru:records>
+</sru:searchRetrieveResponse>

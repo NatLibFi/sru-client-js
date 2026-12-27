@@ -1,0 +1,12 @@
+[
+  {
+    "dc:title": [
+      {
+        "_": "Example",
+        "$": {
+          "xmlns:dc": "http://purl.org/dc/elements/1.1/"
+        }
+      }
+    ]
+  }
+]
