@@ -180,9 +180,7 @@ export default ({
           return `${baseUrl}?${searchParams.toString()}`;
         }
 
-        // namespace-agnostic json-like query of the json data
-        // returns undefined if the path cannot be resolved
-        // requires that the segments in the path are always namespaced
+        // Resolve SRU paths without stripping prefixes from the record data.
         function pathParser(value, path) {
           const pathArray = `${path}`.split('/');
 
@@ -200,14 +198,17 @@ export default ({
               }
 
               const [, tag] = pathPart.split(':');
-              if (tag in value) {
-                return parse(restOfPathArray, value[tag]);
+              if (!tag) {
+                return undefined;
               }
 
-              return undefined;
+              const key = tag in value ? tag : Object.keys(value).find(name => name.endsWith(`:${tag}`));
+              if (key) {
+                return parse(restOfPathArray, value[key]);
+              }
             }
 
-            return pathParser(restOfPathArray, value);
+            return undefined;
           }
         }
       }

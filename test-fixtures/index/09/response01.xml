@@ -1,0 +1,9 @@
+<searchRetrieveResponse xmlns="http://docs.oasis-open.org/ns/search-ws/sruResponse">
+  <numberOfRecords>0</numberOfRecords>
+  <diagnostics xmlns:d="http://docs.oasis-open.org/ns/search-ws/diagnostic">
+    <d:diagnostic>
+      <d:uri>info:srw/diagnostic/1/66</d:uri>
+      <d:message>Unknown schema for retrieval</d:message>
+    </d:diagnostic>
+  </diagnostics>
+</searchRetrieveResponse>
